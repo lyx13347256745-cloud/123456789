@@ -1,0 +1,6 @@
+{
+  "name": "3D Stone Particle Simulation & Video Studio",
+  "description": "An interactive 3D stone particle physics simulation with real-time mouse interaction, cinematic lighting, TouchDesigner-style visual effects, and high-quality video recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
